@@ -67,6 +67,11 @@ h2 { font-size: clamp(37px, 5vw, 53px); line-height: 1.25; margin-bottom: 17px; 
 .section-lede { color: var(--muted); font-size: 13px; max-width: 610px; line-height: 1.9; margin: 0; }
 .course-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .course-group { background: var(--surface); border: 1px solid var(--line); padding: 25px 27px 22px; min-height: 220px; }
+.course-group:nth-child(3) {
+  grid-column: 1 / -1;
+  width: calc(50% - 9px);
+  margin: 0 auto;
+}
 .group-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 19px; }
 .group-number { color: var(--accent); font-family: var(--serif); font-size: 13px; }
 .group-kicker { color: var(--faint); font-size: 8px; letter-spacing: .18em; }
