@@ -114,6 +114,33 @@ h2 { font-size: clamp(37px, 5vw, 53px); line-height: 1.25; margin-bottom: 17px; 
 .photo-empty h3, .journal-empty h3 { font: 400 21px var(--serif); margin-bottom: 10px; }
 .photo-empty p, .journal-empty p { color: var(--muted); font-size: 12px; max-width: 480px; margin: 0 auto 12px; }
 .photo-empty .photo-instruction { color: var(--faint); font-size: 10px; margin-top: 27px; }
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.photo-card {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card figcaption {
+  padding: 10px 14px;
+  color: var(--muted);
+  font-size: 11px;
+}
+
 code { color: var(--accent-bright); font-size: .95em; }
 .journal-date { color: var(--accent); font-size: 9px; letter-spacing: .18em; display: block; margin-bottom: 18px; }
 .site-footer { border-top: 1px solid var(--line); }
@@ -129,6 +156,8 @@ code { color: var(--accent-bright); font-size: .95em; }
   .content-panel { padding-left: 5%; padding-right: 5%; }
 }
 @media (max-width: 680px) {
+  .photo-grid {
+     grid-template-columns: 1fr;
   .header-inner { min-height: 70px; padding: 0 20px; }
   .menu-toggle { display: block; }
   .primary-nav { display: none; position: absolute; top: 70px; left: 0; right: 0; padding: 10px 20px 18px; background: #12181e; border-bottom: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; }
