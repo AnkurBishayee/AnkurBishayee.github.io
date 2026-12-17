@@ -21,7 +21,7 @@ a { color: inherit; }
 .site-header { position: sticky; top: 0; z-index: 10; background: rgba(16,20,25,.94); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(150,165,177,.15); }
 .header-inner { max-width: 1160px; min-height: 82px; margin: auto; padding: 0 42px; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .wordmark { display: flex; align-items: center; gap: 12px; text-decoration: none; flex-shrink: 0; }
-.monogram { display: grid; place-items: center; width: 37px; height: 37px; border: 1px solid #60717f; color: var(--accent-bright); font: 12px var(--serif); letter-spacing: -.06em; }
+.monogram { display: grid; place-items: center; width: 37px; height: 37px; border: 1px solid #60717f; border-radius: 50%; color: var(--accent-bright); font: 12px var(--serif); letter-spacing: -.06em; }
 .wordmark-text { font-size: 11px; font-weight: 700; letter-spacing: .16em; line-height: 1.35; }
 .wordmark-sub { display: block; color: var(--faint); font-size: 8px; letter-spacing: .2em; font-weight: 500; margin-top: 4px; }
 .primary-nav { display: flex; align-items: center; gap: 25px; }
