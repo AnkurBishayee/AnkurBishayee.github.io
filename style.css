@@ -58,7 +58,7 @@ h1 em, h2 em { color: var(--accent); font-weight: 400; }
 .aside-detail, .aside-note { color: var(--muted); font-size: 11px; margin: 0; }
 .aside-divider { height: 1px; background: var(--line); margin: 22px 0; }
 .interest-list { padding: 0; margin: 0; list-style: none; color: var(--muted); font-size: 11px; line-height: 2.2; }
-.interest-list li::before { content: "—"; color: var(--accent); margin-right: 9px; }
+
 .hero-index { position: absolute; bottom: 36px; right: 8.5%; color: var(--faint); font-size: 9px; letter-spacing: .16em; }
 .content-panel { padding: 75px 8.5% 90px; }
 .section-heading { max-width: 680px; margin-bottom: 48px; }
