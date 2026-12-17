@@ -147,6 +147,9 @@ code { color: var(--accent-bright); font-size: .95em; }
   .footer-inner p:nth-child(2) { display: none; }
   .course-group:nth-child(3) {
     width: 100%;
+  .research-thumb {
+    max-width: 220px;
+  }
   }
 }
 @media (prefers-reduced-motion: reduce) {
