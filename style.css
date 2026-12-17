@@ -114,7 +114,7 @@ h2 { font-size: clamp(37px, 5vw, 53px); line-height: 1.25; margin-bottom: 17px; 
 code { color: var(--accent-bright); font-size: .95em; }
 .journal-date { color: var(--accent); font-size: 9px; letter-spacing: .18em; display: block; margin-bottom: 18px; }
 .site-footer { border-top: 5px solid var(--line); }
-.footer-inner { max-width: 1160px; margin: auto; padding: 24px 42px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+.footer-inner { font-family: var(--serif); max-width: 1160px; margin: auto; padding: 24px 42px; display: flex; align-items: center; justify-content: space-between; gap: 15px; }
 .footer-name { font-family: var(--serif); color: var(--text); font-size: 12px; text-decoration: none; }
 .footer-inner p { color: var(--faint); font-size: 15px; letter-spacing: .04em; margin: 0; }
 @media (max-width: 850px) {
