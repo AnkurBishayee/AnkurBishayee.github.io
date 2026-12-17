@@ -34,7 +34,10 @@ a { color: inherit; }
 main { max-width: 1160px; min-height: calc(100vh - 170px); margin: auto; padding: 0 42px; }
 .panel { min-height: 640px; animation: enter .32s ease both; }
 .panel[hidden] { display: none; }
-@keyframes enter { from { opacity: .3; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes enter {
+  from { opacity: .3; }
+  to { opacity: 1; }
+}
 .hero-panel { position: relative; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(230px, .7fr); align-items: center; gap: 100px; padding: 92px 8.5% 105px; }
 .hero-copy { max-width: 630px; }
 .eyebrow { display: flex; align-items: center; gap: 13px; color: var(--accent); font-size: 9px; font-weight: 600; letter-spacing: .2em; margin: 0 0 25px; }
