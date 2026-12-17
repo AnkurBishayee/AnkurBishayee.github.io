@@ -64,7 +64,7 @@ h1 em, h2 em { color: var(--accent); font-weight: 400; }
 .section-heading { max-width: 680px; margin-bottom: 48px; }
 .section-heading .eyebrow { margin-bottom: 17px; }
 h2 { font-size: clamp(37px, 5vw, 53px); line-height: 1.25; margin-bottom: 17px; }
-.section-lede { color: var(--muted); font-size: 13px; max-width: 610px; line-height: 1.9; margin: 0; }
+.section-lede { color: var(--muted); font-size: 15px; max-width: 610px; line-height: 1.9; margin: 0; }
 .course-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
 .course-group { background: var(--surface); border: 1px solid var(--line); padding: 25px 27px 22px; min-height: 220px; }
 .course-group:nth-child(3) {
